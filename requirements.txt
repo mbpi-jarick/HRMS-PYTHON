@@ -1,0 +1,6 @@
+PyQt6
+psycopg2-binary
+qt-material
+matplotlib
+reportlab
+openpyxl
